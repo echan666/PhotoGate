@@ -13,7 +13,7 @@
 
 ## 🎬 Live Demo
 
-https://github.com/user-attachments/assets/4ef3b8bc-1098-4d1d-b337-d6523c4630fa
+https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ## ✨ Key Highlights
 
