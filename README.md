@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/4ef3b8bc-1098-4d1d-b337-d6523c4630fa
 
 ![PhotoGate 主视觉总览](https://github.com/user-attachments/assets/14328e89-1062-4ebe-9d10-4e70f78965fe)
 
-![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/d83ba442-dc94-4d8d-be88-3cf8ef98c4ba)
+![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/aab571ff-36f9-4995-8918-ee03b2b5a2fa)
 
 ## 📦 版本更新说明（v1.1.0）
 
