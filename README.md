@@ -1,5 +1,7 @@
 # PhotoGate · 相册废图清道夫
 
+🌐 **简体中文** | [English](./README_EN.md)
+
 > 纯本地 Apple Vision 扫描揪出付款码/工作截图/糊片/>85%相似连拍，一键归集待清理相簿
 
 ## 📥 最新版本下载
@@ -32,13 +34,13 @@ https://github.com/user-attachments/assets/4ef3b8bc-1098-4d1d-b337-d6523c4630fa
 
 ## 🖼️ 界面与功能预览
 
-![PhotoGate 界面预览 1](https://github.com/user-attachments/assets/d9eb02fc-3e93-46e3-93c4-76bf0c461156)
+![PhotoGate · Apple27主视觉横幅](https://github.com/user-attachments/assets/f34c655e-24ee-41b9-acff-289edb1062d7)
 
-![PhotoGate 界面预览 2](https://github.com/user-attachments/assets/d118e64c-6ab9-4881-af75-60835b96c0cd)
+![PhotoGate · 实机Bento拆解](https://github.com/user-attachments/assets/93723ef7-3025-458f-8525-e3be9c8c3944)
 
 ![PhotoGate 主视觉总览](https://github.com/user-attachments/assets/14328e89-1062-4ebe-9d10-4e70f78965fe)
 
-![PhotoGate Overview](https://github.com/user-attachments/assets/bb1598ac-9d99-4c52-9a3d-10ef7ca6e730)
+![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/d83ba442-dc94-4d8d-be88-3cf8ef98c4ba)
 
 ## 📦 版本更新说明（v1.1.0）
 
