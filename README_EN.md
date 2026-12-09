@@ -1,13 +1,13 @@
-# PhotoGate — On-Device Photo Cleaner for macOS
+# PhotoGate
 
 🌐 [简体中文](https://github.com/echan666/PhotoGate#readme) | **English**
 
-> 100% offline Apple Vision photo cleaner for macOS — spots QR receipts, text screenshots, blurry shots & >85% similar bursts, safely staging them into a dedicated Photos album with zero auto-deletion.
+> On-device Apple Vision scanner to detect QR codes, work screenshots, blurry shots, and >85% similar bursts, plus reverse image search and one-click cleanup album grouping.
 
 ## 📥 Download Latest Release
 
-- **Latest Version**: `v1.1.0` · 2.18 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
-- **Direct Installer (.dmg)**: [PhotoGate v1.1.0 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.1.0/PhotoGate-v1.1.0-macOS.dmg)
+- **Latest Version**: `v1.2.0` · 2.41 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
+- **Direct Installer (.dmg)**: [PhotoGate v1.2.0 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.2.0/PhotoGate-v1.2.0-macOS.dmg)
 - **All Releases**: [GitHub Releases](https://github.com/echan666/PhotoGate/releases/latest)
 - **Feedback & Discussions**: [Feedback & Release Thread (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
@@ -17,11 +17,10 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ## ✨ Key Highlights
 
-- **Zero Auto-Deletion (Gate, Not Shredder)**: Never calls `PHAssetChangeRequest.deleteAssets`. Suspicious clutter is staged safely into a dedicated `PhotoGate` album in Apple Photos so you keep 100% final control.
-- **100% On-Device Apple Vision Engine**: Runs completely offline on Apple Silicon with native `PhotoKit` + `Vision` + `CoreGraphics` to classify QR/receipts, text screenshots (with copyable OCR), blurry/dark shots, and >85% similar bursts.
-- **3D Burst Stacks & Retina Preview**: Grouped bursts show keep/clear counts at a glance, with side-by-side comparison, automatic best-frame recommendation, and `2048px` Retina double-click preview.
-- **Apple 27 Liquid Glass Design**: Floating translucent islands, scroll-edge feathering, borderless Apple Graphite dark mode, and ultra-minimal 2–4 word controls.
-- **Silent Background Watch & External SSD Support**: Optional LaunchAgent scheduled scans, menu bar mode, and auto-skip protection when an external SSD cache is unplugged.
+- **On-Device Vision Scan**: Detects payment QR codes, work screenshots, blurry photos, and >85% similar bursts locally without cloud uploads.
+- **Reverse Image Search**: Searches the full library via drag-and-drop, file picker, Cmd+V, or photo preview using cached Apple Vision feature prints and a live 55%-85% threshold.
+- **Resilient iCloud Fetching**: Prioritizes local thumbnails, cancels hung async requests, auto-trips on consecutive cloud failures, and adds a Local Only / Include iCloud toggle with a Stop button.
+- **Cleanup Grouping & Updates**: Collects flagged items into a single cleanup album and includes automatic update checks with direct CDN upgrades.
 
 ## 🖼️ Screenshots & Overview
 
@@ -33,12 +32,14 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ![PhotoGate Screenshot 4](https://github.com/user-attachments/assets/3a1aa5c0-7d87-489d-84c5-60f61dc55467)
 
-## 📦 Release Notes (v1.1.0)
+## 📦 Release Notes (v1.2.0)
 
-- **Version**: `v1.1.0`
-- **What's New**: Apple 27 Liquid Glass floating-island redesign, scroll-edge feathering, borderless dark mode, free unlimited scanning + first 20 staged photos, and offline Ed25519 license verification.
-- **Package**: `PhotoGate-v1.1.0-macOS.dmg` (2.18 MB)
-- **SHA-256**: `b7a343fee2ed99b2c993d3d28d17f70efe6dec7cd53c6865535bc025a726d8cd`
+- **Version**: `v1.2.0`
+- **What's New**: 1. Added Similar Search across the entire photo library: drag and drop, pick a file, paste with Cmd+V, or click Find Similar from any photo preview; cached on-device Apple Vision feature prints search the library in seconds with a live 55%-85% similarity threshold.
+2. Fixed hangs when fetching from Optimize Mac Storage iCloud libraries: prioritizes local derived thumbnails, cancels timed-out async requests immediately, trips a circuit breaker on consecutive cloud failures, and adds a Local Only / Include iCloud toggle plus a Stop button.
+3. Added automatic update checks with an Apple 27 confirmation dialog and one-click direct CDN upgrades.
+- **Package**: `PhotoGate-v1.2.0-macOS.dmg` (2.41 MB)
+- **SHA-256**: `45f571a72695db87947b08d07b9e027b0829c28badf2af3138e9146de1b98a49`
 
 ## 💬 Feedback & Updates
 
