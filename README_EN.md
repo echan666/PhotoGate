@@ -2,7 +2,7 @@
 
 🌐 [简体中文](https://github.com/echan666/PhotoGate#readme) | **English**
 
-> In-app one-click auto-updater with auto-install toggle; local Apple Vision scanning and full-library visual similarity search.
+> In-app streaming auto-update and auto-install controls; on-device Apple Vision scanning and full-library visual similarity search.
 
 ## 📥 Download Latest Release
 
@@ -17,10 +17,10 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ## ✨ Key Highlights
 
-- **In-App Auto-Updater**: Live download progress with 5-route CDN / GitHub fallback, SHA-256 verification, silent mount-and-replace, and auto-relaunch.
-- **Auto-Check & Auto-Install**: Configurable toggles in Settings or the update dialog for idle background updates.
-- **Local Apple Vision Scan**: Identifies payment QR codes, work screenshots, blurry shots, and >85% similar bursts for one-click staging.
-- **Visual Similarity Search**: Search across your library via drag-and-drop, file picker, Cmd+V paste, or Find Similar with iCloud hang protection.
+- **In-App Streaming Updater**: Live download progress inside the update dialog with 5-route CDN/GitHub fallback, SHA-256 verification, silent replacement, and automatic relaunch.
+- **Auto-Check & Auto-Install Toggles**: Automatically downloads and installs new releases while idle, configurable in Settings or the update dialog.
+- **On-Device Visual Similarity Search**: Search your entire photo library via drag-and-drop, file picker, ⌘V paste, or Find Similar using Apple Vision.
+- **iCloud Stall Protection**: Built-in circuit breaker prevents hangs when scanning libraries with cloud-stored iCloud Photos.
 
 ## 🖼️ Screenshots & Overview
 
@@ -35,9 +35,9 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 ## 📦 Release Notes (v1.2.1)
 
 - **Version**: `v1.2.1`
-- **What's New**: 1. In-app streaming auto-updater: displays live download progress directly in the update dialog with 5-route CDN / GitHub fallback, SHA-256 verification, silent mount-and-replace, and automatic relaunch.
-2. Auto-check and auto-install toggles: enable auto-install in Settings or the update dialog to automatically download and apply updates when idle.
-3. Retains v1.2.0 full-library visual similarity search (drag-and-drop, file picker, Cmd+V paste, Find Similar) and iCloud Photos hang-prevention circuit breaker.
+- **What's New**: 1. In-app streaming auto-updater: Displays live download progress directly in the update dialog with 5-route CDN and GitHub fallback, SHA-256 verification, silent mount-and-replace, and automatic relaunch.
+2. Dual auto-check and auto-install toggles: Enable auto-install in Settings or the update dialog to automatically download and apply new releases while idle.
+3. Retains v1.2.0 full-library visual similarity search (drag-and-drop, file picker, ⌘V paste, and Find Similar) along with iCloud cloud photo stall-protection circuit breaking.
 - **Package**: `PhotoGate-v1.2.1-macOS.dmg` (2.44 MB)
 - **SHA-256**: `02553edd30820f6075f17e8f4ba271ddf55a6fe318faa70ba719aa7ff80bf005`
 
