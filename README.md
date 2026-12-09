@@ -2,14 +2,14 @@
 
 🌐 **简体中文** | [English](./README_EN.md)
 
-> 纯本地 Apple Vision 扫描揪出付款码/工作截图/糊片/>85%相似连拍 + 全库以图搜相似，一键归集待清理相簿
+> 全新 Apple 27 应用内一键自动更新与自动安装开关；纯本地 Apple Vision 扫描与全库图搜相似
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.2.0` · 2.41 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **GitHub Releases 下载**：[PhotoGate v1.2.0 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.2.0/PhotoGate-v1.2.0-macOS.dmg)
+- **当前版本**：`v1.2.1` · 2.44 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **GitHub Releases 下载**：[PhotoGate v1.2.1 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.2.1/PhotoGate-v1.2.1-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/PhotoGate/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/0498eb6ffab5)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/0d2a560c9e1d)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
 ## 🎬 实机演示
@@ -42,14 +42,14 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/aab571ff-36f9-4995-8918-ee03b2b5a2fa)
 
-## 📦 版本更新说明（v1.2.0）
+## 📦 版本更新说明（v1.2.1）
 
-- **版本号**：`v1.2.0`
-- **更新说明**：1. 新增「图搜相似」全相册以图搜图：支持拖入、选图、⌘V 粘贴参考图或预览任意照片一键「找相似」，端侧 Apple Vision 特征缓存秒级检索全库，支持 55%–85% 实时调门槛。
-2. 修复 iCloud 优化存储相册拉图卡死问题：本地衍生缩略图优先 + 异步超时即时取消 + 云端连续失败自动熔断，新增「仅本机 / 含云端」切换与「停止」按钮。
-3. 新增自动检测版本更新与 Apple 27「是否更新」确认弹窗，支持国内免梯 CDN 一键升级。
-- **安装包**：`PhotoGate-v1.2.0-macOS.dmg`（2.41 MB）
-- **SHA-256**：`45f571a72695db87947b08d07b9e027b0829c28badf2af3138e9146de1b98a49`
+- **版本号**：`v1.2.1`
+- **更新说明**：1. 全新 Apple 27 应用内流式自动更新：在更新弹窗内直接显示实时下载进度，支持 5 线路国内免梯 CDN / GitHub 自动回退、SHA-256 校验、静默挂载替换并自动重启，彻底告别跳转浏览器手动拖包。
+2. 新增「自动检测 / 自动安装」双开关：可在设置或更新弹窗内开启「自动安装」，空闲时发现新版本自动完成下载与替换。
+3. 完整保留 v1.2.0 全库「图搜相似」（拖入/选图/⌘V 粘贴/找相似）与 iCloud 云端照片防卡死熔断。
+- **安装包**：`PhotoGate-v1.2.1-macOS.dmg`（2.44 MB）
+- **SHA-256**：`02553edd30820f6075f17e8f4ba271ddf55a6fe318faa70ba719aa7ff80bf005`
 
 ## 💬 使用反馈与更新动态
 
