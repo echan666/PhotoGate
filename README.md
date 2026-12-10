@@ -6,10 +6,11 @@
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.2.1` · 2.44 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **GitHub Releases 下载**：[PhotoGate v1.2.1 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.2.1/PhotoGate-v1.2.1-macOS.dmg)
+- **当前版本**：`v1.2.2` · 2.44 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[PhotoGate v1.2.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.2.2-macOS.dmg)
+- **GitHub Releases 下载**：[PhotoGate v1.2.2 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.2.2/PhotoGate-v1.2.2-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/PhotoGate/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/0d2a560c9e1d)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/e0e03c28284a)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
 ## 🎬 实机演示
@@ -34,14 +35,12 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/aab571ff-36f9-4995-8918-ee03b2b5a2fa)
 
-## 📦 版本更新说明（v1.2.1）
+## 📦 版本更新说明（v1.2.2）
 
-- **版本号**：`v1.2.1`
-- **更新说明**：1. 全新 Apple 27 应用内流式自动更新：在更新弹窗内直接显示实时下载进度，支持 5 线路国内免梯 CDN / GitHub 自动回退、SHA-256 校验、静默挂载替换并自动重启，彻底告别跳转浏览器手动拖包。
-2. 新增「自动检测 / 自动安装」双开关：可在设置或更新弹窗内开启「自动安装」，空闲时发现新版本自动完成下载与替换。
-3. 完整保留 v1.2.0 全库「图搜相似」（拖入/选图/⌘V 粘贴/找相似）与 iCloud 云端照片防卡死熔断。
-- **安装包**：`PhotoGate-v1.2.1-macOS.dmg`（2.44 MB）
-- **SHA-256**：`02553edd30820f6075f17e8f4ba271ddf55a6fe318faa70ba719aa7ff80bf005`
+- **版本号**：`v1.2.2`
+- **更新说明**：v1.2.2 兼容性修复：显式锁定编译部署目标为 arm64-apple-macos14.0（Mach-O LC_BUILD_VERSION minos 14.0），彻底修复 macOS 14 Sonoma / macOS 15 Sequoia 无法启动的问题。
+- **安装包**：`PhotoGate-v1.2.2-macOS.dmg`（2.44 MB）
+- **SHA-256**：`840e1fd40d1a8055fa11179d9d0ca0b0179ef4e81f46214aedd64c9a8fb1d0ac`
 
 ## 💬 使用反馈与更新动态
 
