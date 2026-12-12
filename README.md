@@ -2,15 +2,15 @@
 
 🌐 **简体中文** | [English](./README_EN.md)
 
-> 全新 Apple 27 应用内一键自动更新与自动安装开关；纯本地 Apple Vision 扫描与全库图搜相似
+> 全新 v1.3.0：表情异常/曝光异常端侧识别 + 扑克牌叠放 + 左键双向框选 + 可编辑本地视觉模型规则
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.2.2` · 2.44 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **国内高速直链（免梯 CDN）**：[PhotoGate v1.2.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.2.2-macOS.dmg)
-- **GitHub Releases 下载**：[PhotoGate v1.2.2 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.2.2/PhotoGate-v1.2.2-macOS.dmg)
+- **当前版本**：`v1.3.0` · 2.65 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[PhotoGate v1.3.0 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.0-macOS.dmg)
+- **GitHub Releases 下载**：[PhotoGate v1.3.0 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.0/PhotoGate-v1.3.0-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/PhotoGate/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/e0e03c28284a)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/526aae82ebb2)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
 ## 🎬 实机演示
@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 - **闭环同步，零心理负担**：点击「归集」自动深链直达系统照片的「待清理」相簿；用户在最熟悉的 Apple 照片里确认无误后按 `⌘ + Delete` 清理，切回 PhotoGate 窗口时通过 `PHPhotoLibraryChangeObserver` 自动感知并实时同步剔除已删项。
 - **零网费、零遥测、零云依赖**：断网照常满血运行；同时为极客用户预留可选的本地 Ollama 视觉模型（如 `qwen3-vl:4b`）边界复核开关。
 - **小硬盘友好**：支持将轻量缩略图缓存指定到外置固态硬盘，且在定时后台扫描时具备「掉盘自动跳过」保护。
-- **叠放 / 平铺自由切换**：高相似连拍默认以 3D 叠放卡片呈现，一眼看到「留几张、删几张、省多少空间」；一键可切换平铺展开，或双击进入并排挑片对比窗（支持「留最佳 / 只留这张 / 全留」，全删时主动亮黄预警防误操作）。
+- **叠放 / 平铺自由切换**：高相似连拍与「已保留」相似组均支持扑克牌叠放呈现，悬停即轻抬并扇形展开最多 3 张副卡，一眼看到「留几张、删几张、省多少空间」；单击整张卡片或照片即切换选中，双击排他打开对比/预览且不误触勾选，并可通过「已保留」白名单永久隔离。
 
 ## 🖼️ 界面与功能预览
 
@@ -35,12 +35,12 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/aab571ff-36f9-4995-8918-ee03b2b5a2fa)
 
-## 📦 版本更新说明（v1.2.2）
+## 📦 版本更新说明（v1.3.0）
 
-- **版本号**：`v1.2.2`
-- **更新说明**：v1.2.2 兼容性修复：显式锁定编译部署目标为 arm64-apple-macos14.0（Mach-O LC_BUILD_VERSION minos 14.0），彻底修复 macOS 14 Sonoma / macOS 15 Sequoia 无法启动的问题。
-- **安装包**：`PhotoGate-v1.2.2-macOS.dmg`（2.44 MB）
-- **SHA-256**：`840e1fd40d1a8055fa11179d9d0ca0b0179ef4e81f46214aedd64c9a8fb1d0ac`
+- **版本号**：`v1.3.0`
+- **更新说明**：v1.3.0 全新升级：新增「表情异常」全时端侧人像筛查与「曝光异常（过曝/欠曝）」直方图识别（保护白底截图/发票与正常夜景）；统一 Apple 蓝单选框与未选柔暗淡出、支持左键双向拖拽框选（含取消选择）；待清理及全分类页扑克牌叠放与悬停扇开；双击分栏 Retina 详情预览；新增本地 Ollama 视觉模型推荐指引与可编辑 VLMReviewRules.md 规则文件。
+- **安装包**：`PhotoGate-v1.3.0-macOS.dmg`（2.65 MB）
+- **SHA-256**：`6dff402cebcfd8b4f9a01fb41c7270e505c684a80efe2942cf1751d6ab00eedf`
 
 ## 💬 使用反馈与更新动态
 
