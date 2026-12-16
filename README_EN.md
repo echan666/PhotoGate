@@ -2,26 +2,26 @@
 
 🌐 [简体中文](https://github.com/echan666/PhotoGate#readme) | **English**
 
-> On-device expression and exposure anomaly detection, stacked card browsing, bidirectional drag selection, and editable local VLM rules.
+> On-device expression and exposure anomaly detection, card-stack grouping, bidirectional marquee selection, and editable local vision model rules
 
 ## 📥 Download Latest Release
 
-- **Latest Version**: `v1.3.0` · 2.65 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
-- **Direct Installer (.dmg)**: [PhotoGate v1.3.0 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.0/PhotoGate-v1.3.0-macOS.dmg)
-- **Global Mirror (jsDelivr CDN)**: [PhotoGate v1.3.0 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.0-macOS.dmg)
+- **Latest Version**: `v1.3.1` · 2.66 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
+- **Direct Installer (.dmg)**: [PhotoGate v1.3.1 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.1/PhotoGate-v1.3.1-macOS.dmg)
+- **Global Mirror (jsDelivr CDN)**: [PhotoGate v1.3.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.1-macOS.dmg)
 - **All Releases**: [GitHub Releases](https://github.com/echan666/PhotoGate/releases/latest)
 - **Feedback & Discussions**: [Feedback & Release Thread (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
 ## 🎬 Live Demo
 
-https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
+https://github.com/user-attachments/assets/23fa73cd-4e1d-4596-9c84-b5f7282d668a
 
 ## ✨ Key Highlights
 
-- **On-Device Expression & Exposure Detection**: Screens portrait expressions and histogram-based over/underexposure locally while protecting white-background screenshots, receipts, and normal night photos.
-- **Bidirectional Drag Selection**: Supports left-click dragging in any direction to select or deselect items, paired with unified Apple blue checkboxes and subtle dimming on unselected cards.
-- **Stacked Card Fan-Out & Retina Split Preview**: Displays stacked card groups that fan out on hover in triage and category views, with double-click split-pane Retina inspection.
-- **Customizable Local Ollama VLM Rules**: Includes local Ollama vision model recommendations and an editable `VLMReviewRules.md` file for tailoring screening criteria.
+- **On-device anomaly detection**: Detects expression and exposure anomalies locally.
+- **Card-stack grouping**: Organizes photos in a compact, stacked layout.
+- **Left-click bidirectional marquee selection**: Drag with the left mouse button to select items in either direction.
+- **Editable local vision rules**: Customize local vision model rules to tailor filtering behavior.
 
 ## 🖼️ Screenshots & Overview
 
@@ -33,12 +33,12 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ![PhotoGate Screenshot 4](https://github.com/user-attachments/assets/3a1aa5c0-7d87-489d-84c5-60f61dc55467)
 
-## 📦 Release Notes (v1.3.0)
+## 📦 Release Notes (v1.3.1)
 
-- **Version**: `v1.3.0`
-- **What's New**: v1.3.0 introduces on-device portrait expression screening and histogram-based exposure anomaly detection (overexposure and underexposure) while preserving white-background screenshots, receipts, and night shots. This release also adds unified Apple blue checkboxes with soft dimming for unselected items, bidirectional left-click drag selection and deselection, stacked card layouts with hover fan-out across triage and category views, double-click split-pane Retina detail previews, local Ollama vision model recommendations, and an editable VLMReviewRules.md rules file.
-- **Package**: `PhotoGate-v1.3.0-macOS.dmg` (2.65 MB)
-- **SHA-256**: `6dff402cebcfd8b4f9a01fb41c7270e505c684a80efe2942cf1751d6ab00eedf`
+- **Version**: `v1.3.1`
+- **What's New**: v1.3.1 refines dialog layout and interaction responsiveness, continuing support for on-device expression and exposure anomaly detection, card-stack grouping, left-click bidirectional marquee selection, and editable local vision model rules.
+- **Package**: `PhotoGate-v1.3.1-macOS.dmg` (2.66 MB)
+- **SHA-256**: `df0145678271544ad3a9716e30af796cb18f8cc2209694ec4be5f4011fa02ed0`
 
 ## 💬 Feedback & Updates
 
