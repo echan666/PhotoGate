@@ -6,16 +6,16 @@
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.3.0` · 2.65 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **国内高速直链（免梯 CDN）**：[PhotoGate v1.3.0 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.0-macOS.dmg)
-- **GitHub Releases 下载**：[PhotoGate v1.3.0 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.0/PhotoGate-v1.3.0-macOS.dmg)
+- **当前版本**：`v1.3.1` · 2.66 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[PhotoGate v1.3.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.1-macOS.dmg)
+- **GitHub Releases 下载**：[PhotoGate v1.3.1 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.1/PhotoGate-v1.3.1-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/PhotoGate/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/526aae82ebb2)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/8cfca73f9ad2)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
 ## 🎬 实机演示
 
-https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
+https://github.com/user-attachments/assets/23fa73cd-4e1d-4596-9c84-b5f7282d668a
 
 ## ✨ 核心特性
 
@@ -33,14 +33,14 @@ https://github.com/user-attachments/assets/3ebb8dff-d1fe-4be1-b803-7778a56a4dae
 
 ![PhotoGate 主视觉总览](https://github.com/user-attachments/assets/14328e89-1062-4ebe-9d10-4e70f78965fe)
 
-![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/aab571ff-36f9-4995-8918-ee03b2b5a2fa)
+![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/a91a358d-652c-441a-b9fa-9f626e66d249)
 
-## 📦 版本更新说明（v1.3.0）
+## 📦 版本更新说明（v1.3.1）
 
-- **版本号**：`v1.3.0`
-- **更新说明**：v1.3.0 全新升级：新增「表情异常」全时端侧人像筛查与「曝光异常（过曝/欠曝）」直方图识别（保护白底截图/发票与正常夜景）；统一 Apple 蓝单选框与未选柔暗淡出、支持左键双向拖拽框选（含取消选择）；待清理及全分类页扑克牌叠放与悬停扇开；双击分栏 Retina 详情预览；新增本地 Ollama 视觉模型推荐指引与可编辑 VLMReviewRules.md 规则文件。
-- **安装包**：`PhotoGate-v1.3.0-macOS.dmg`（2.65 MB）
-- **SHA-256**：`6dff402cebcfd8b4f9a01fb41c7270e505c684a80efe2942cf1751d6ab00eedf`
+- **版本号**：`v1.3.1`
+- **更新说明**：v1.3.1 体验优化：精简解锁弹窗布局与交互体验；延续表情/曝光异常端侧识别、扑克牌叠放、左键双向框选与可编辑本地视觉模型规则。
+- **安装包**：`PhotoGate-v1.3.1-macOS.dmg`（2.66 MB）
+- **SHA-256**：`df0145678271544ad3a9716e30af796cb18f8cc2209694ec4be5f4011fa02ed0`
 
 ## 💬 使用反馈与更新动态
 
