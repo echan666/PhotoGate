@@ -2,13 +2,13 @@
 
 🌐 [简体中文](https://github.com/echan666/PhotoGate#readme) | **English**
 
-> On-device expression and exposure anomaly detection, card-stack grouping, bidirectional marquee selection, and editable local vision model rules
+> On-device expression and exposure anomaly detection, card-stack grouping, bidirectional marquee selection, and editable local vision model rules.
 
 ## 📥 Download Latest Release
 
-- **Latest Version**: `v1.3.1` · 2.66 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
-- **Direct Installer (.dmg)**: [PhotoGate v1.3.1 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.1/PhotoGate-v1.3.1-macOS.dmg)
-- **Global Mirror (jsDelivr CDN)**: [PhotoGate v1.3.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.1-macOS.dmg)
+- **Latest Version**: `v1.3.2` · 3.21 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
+- **Direct Installer (.dmg)**: [PhotoGate v1.3.2 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.2/PhotoGate-v1.3.2-macOS.dmg)
+- **Global Mirror (jsDelivr CDN)**: [PhotoGate v1.3.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.2-macOS.dmg)
 - **All Releases**: [GitHub Releases](https://github.com/echan666/PhotoGate/releases/latest)
 - **Feedback & Discussions**: [Feedback & Release Thread (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
@@ -18,10 +18,11 @@ https://github.com/user-attachments/assets/23fa73cd-4e1d-4596-9c84-b5f7282d668a
 
 ## ✨ Key Highlights
 
-- **On-device anomaly detection**: Detects expression and exposure anomalies locally.
-- **Card-stack grouping**: Organizes photos in a compact, stacked layout.
-- **Left-click bidirectional marquee selection**: Drag with the left mouse button to select items in either direction.
-- **Editable local vision rules**: Customize local vision model rules to tailor filtering behavior.
+- **PGFV3 & Accelerate Search**: Binary vector indexing and Accelerate matrix operations cut 10,000-photo search time by 85% with 60x faster cold loading.
+- **Refined Blur & OCR Detection**: Improved motion-blur and out-of-focus subject detection paired with exact OCR text search.
+- **Faster Local Vision Review**: Local Ollama vision model verification optimized to ~4 seconds with editable custom rules.
+- **Streamlined Photo Triage**: On-device expression and exposure anomaly detection, card-stack grouping, and bidirectional left-drag marquee selection.
+- **Native Liquid Glass UI**: Updated V3 layered glass app icon and native Apple 27 Liquid Glass macOS interface.
 
 ## 🖼️ Screenshots & Overview
 
@@ -33,12 +34,12 @@ https://github.com/user-attachments/assets/23fa73cd-4e1d-4596-9c84-b5f7282d668a
 
 ![PhotoGate Screenshot 4](https://github.com/user-attachments/assets/3a1aa5c0-7d87-489d-84c5-60f61dc55467)
 
-## 📦 Release Notes (v1.3.1)
+## 📦 Release Notes (v1.3.2)
 
-- **Version**: `v1.3.1`
-- **What's New**: v1.3.1 refines dialog layout and interaction responsiveness, continuing support for on-device expression and exposure anomaly detection, card-stack grouping, left-click bidirectional marquee selection, and editable local vision model rules.
-- **Package**: `PhotoGate-v1.3.1-macOS.dmg` (2.66 MB)
-- **SHA-256**: `df0145678271544ad3a9716e30af796cb18f8cc2209694ec4be5f4011fa02ed0`
+- **Version**: `v1.3.2`
+- **What's New**: v1.3.2 performance and UI update: PGFV3 binary vector indexing and Accelerate matrix search reduce 10,000-photo library search time by 85% and speed up cold loading by 60x; improved motion-blur and out-of-focus subject detection alongside exact OCR search; local Ollama vision model review latency reduced to ~4 seconds; updated with a V3 layered glass icon and a native Apple 27 Liquid Glass interface.
+- **Package**: `PhotoGate-v1.3.2-macOS.dmg` (3.21 MB)
+- **SHA-256**: `12843279b4f899ba9c090a42b62e9e4603368074a91a3146c2879fcde09510bc`
 
 ## 💬 Feedback & Updates
 
