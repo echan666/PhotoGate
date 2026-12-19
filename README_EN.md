@@ -6,7 +6,7 @@
 
 ## 📥 Download Latest Release
 
-- **Latest Version**: `v1.3.2` · 3.21 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
+- **Latest Version**: `v1.3.2` · 3.23 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
 - **Direct Installer (.dmg)**: [PhotoGate v1.3.2 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.2/PhotoGate-v1.3.2-macOS.dmg)
 - **Global Mirror (jsDelivr CDN)**: [PhotoGate v1.3.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.2-macOS.dmg)
 - **All Releases**: [GitHub Releases](https://github.com/echan666/PhotoGate/releases/latest)
@@ -38,8 +38,8 @@ https://github.com/user-attachments/assets/23fa73cd-4e1d-4596-9c84-b5f7282d668a
 
 - **Version**: `v1.3.2`
 - **What's New**: v1.3.2 performance and UI update: PGFV3 binary vector indexing and Accelerate matrix search reduce 10,000-photo library search time by 85% and speed up cold loading by 60x; improved motion-blur and out-of-focus subject detection alongside exact OCR search; local Ollama vision model review latency reduced to ~4 seconds; updated with a V3 layered glass icon and a native Apple 27 Liquid Glass interface.
-- **Package**: `PhotoGate-v1.3.2-macOS.dmg` (3.21 MB)
-- **SHA-256**: `12843279b4f899ba9c090a42b62e9e4603368074a91a3146c2879fcde09510bc`
+- **Package**: `PhotoGate-v1.3.2-macOS.dmg` (3.23 MB)
+- **SHA-256**: `ee1b6c96c7e39c4276dc85272251efa2b39caf56b452a17cd8f33c54d07abfda`
 
 ## 💬 Feedback & Updates
 
