@@ -2,15 +2,15 @@
 
 🌐 **简体中文** | [English](./README_EN.md)
 
-> v1.3.2：PGFV3 向量检索提速 85% + Apple 27 液态玻璃 + 表情/曝光异常识别 + 扑克牌叠放
+> v1.3.4：菜单栏迷你控制中心 + 边缘柔和渐隐与平铺叠放秒切 + 红心收藏锁死保护 + 三步更新大窗口
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.3.2` · 3.23 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **国内高速直链（免梯 CDN）**：[PhotoGate v1.3.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.2-macOS.dmg)
-- **GitHub Releases 下载**：[PhotoGate v1.3.2 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.2/PhotoGate-v1.3.2-macOS.dmg)
+- **当前版本**：`v1.3.4` · 3.51 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[PhotoGate v1.3.4 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/PhotoGate-v1.3.4-macOS.dmg)
+- **GitHub Releases 下载**：[PhotoGate v1.3.4 (.dmg)](https://github.com/echan666/PhotoGate/releases/download/v1.3.4/PhotoGate-v1.3.4-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/PhotoGate/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/5df3db3166b8)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/8787bf667004)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/PhotoGate/issues/1)
 
 ## 🎬 实机演示
@@ -35,12 +35,12 @@ https://github.com/user-attachments/assets/23fa73cd-4e1d-4596-9c84-b5f7282d668a
 
 ![PhotoGate 界面预览 4](https://github.com/user-attachments/assets/a91a358d-652c-441a-b9fa-9f626e66d249)
 
-## 📦 版本更新说明（v1.3.2）
+## 📦 版本更新说明（v1.3.4）
 
-- **版本号**：`v1.3.2`
-- **更新说明**：v1.3.2 性能与界面升级：PGFV3 二进制向量索引与 Accelerate 矩阵检索大幅提速（万张相册检索提速 85%、冷加载提速 60×）；优化动态模糊/主体虚化判定与 OCR 精准搜索；优化本地 Ollama 视觉模型复核速度至约 4 秒；换装全新 V3 玻璃叠层图标与 Apple 27 Liquid Glass 原生界面。
-- **安装包**：`PhotoGate-v1.3.2-macOS.dmg`（3.23 MB）
-- **SHA-256**：`ee1b6c96c7e39c4276dc85272251efa2b39caf56b452a17cd8f33c54d07abfda`
+- **版本号**：`v1.3.4`
+- **更新说明**：顶部菜单栏升级为卡片式迷你控制中心；主界面上下栏启用柔和渐隐模糊并大幅提速平铺/叠放切换；红心收藏照片全程锁死保护，新增「随手拍」「待复核」防误杀分层并优化过曝/欠曝及二维码/截屏边界；软件更新改为居中三步大窗口并同步菜单栏百分比。
+- **安装包**：`PhotoGate-v1.3.4-macOS.dmg`（3.51 MB）
+- **SHA-256**：`e93c478677fe95f0b7e1d07fd19431b706eb7a7ce4fdac5c544141365c1affc5`
 
 ## 💬 使用反馈与更新动态
 
